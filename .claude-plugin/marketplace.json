@@ -112,6 +112,15 @@
       "author": {
         "name": "Jeric1223"
       }
+    },
+    {
+      "name": "agent-context-handoff",
+      "source": "./agent-context-handoff",
+      "description": "대화 맥락(배경·결정·제약·남은 작업)을 Claude Code·다른 에이전트·동료가 질문 없이 이어받을 수 있는 인계용 md 문서와 시작 프롬프트로 정리",
+      "version": "1.0.0",
+      "author": {
+        "name": "Jeric1223"
+      }
     }
   ]
 }

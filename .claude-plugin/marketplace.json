@@ -121,6 +121,15 @@
       "author": {
         "name": "Jeric1223"
       }
+    },
+    {
+      "name": "agent-task-prompt",
+      "source": "./agent-task-prompt",
+      "description": "피클 같은 실행형 AI 에이전트용 작업 프롬프트를 목표·허용·금지·확인 지점·단계 분리·출력 형식으로 작성해, 조사는 맡기고 결제·메시지·가입·계정 변경은 사용자에게 남김",
+      "version": "1.0.0",
+      "author": {
+        "name": "Jeric1223"
+      }
     }
   ]
 }
